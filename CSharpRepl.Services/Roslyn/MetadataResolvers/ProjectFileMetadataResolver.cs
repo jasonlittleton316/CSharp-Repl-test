@@ -39,7 +39,7 @@ internal sealed class ProjectFileMetadataResolver : IIndividualMetadataReference
     private static bool IsProjectReference(string reference)
     {
         var extension = Path.GetExtension(reference)?.ToLower();
-        return extension == ".csproj" || extension == ".sln";
+        return extension == ".csproj";
     }
 
     private ImmutableArray<PortableExecutableReference> LoadProjectReference(string reference, string? baseFilePath, MetadataReferenceProperties properties, MetadataReferenceResolver compositeResolver)
